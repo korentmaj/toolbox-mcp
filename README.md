@@ -1,5 +1,7 @@
 # toolbox
 
+![toolbox finds a tool by search and returns its run line](assets/demo.gif)
+
 An MCP server and command line tool over a folder of Markdown files. Each file describes one of your tools: a command, a script, a system, a skill. Agents find the right one by searching, and call it to get the exact command to run.
 
 ## The problem
