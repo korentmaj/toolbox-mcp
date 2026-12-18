@@ -1,0 +1,46 @@
+{
+  "name": "toolbox-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server and CLI that expose a folder of Markdown tool entries as deferred tools plus a search",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/korentmaj/toolbox-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "tools",
+    "catalog",
+    "cli"
+  ],
+  "type": "module",
+  "bin": {
+    "toolbox": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
